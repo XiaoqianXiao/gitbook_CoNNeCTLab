@@ -41,6 +41,13 @@ Project_Name/
 │                   └── sub-01_task-balloonanalogrisktask_run-01_events.tsv
 │   
 │   └── derivatives/          # 3. Suan la tu dou si. Processed Data (The result of pipelines)
+│       ├── phenotypic/
+│       │   ├── README.md
+│       │   ├── participant_level.tsv (sex, group, baseline age, education, etc.)
+│       │   ├── session_level.tsv (SFA, symptom scores, MRI QC, FC, behavioral measures at each visit: participant_id  session_id      days_from_baseline  SFA_total  PHQ9_total)
+│       │   ├── variable_dictionary.tsv
+│       │   ├── provenance.json
+│       │   └── ...
 │       ├── mriqc/            # QC outputs
 │       ├── fmriprep/         # Preprocessing outputs
 │       ├── freesurfer/       # Surface reconstruction
